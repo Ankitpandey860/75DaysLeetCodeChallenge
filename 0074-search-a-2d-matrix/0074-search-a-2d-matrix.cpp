@@ -1,19 +1,25 @@
 class Solution {
 public:
     bool searchMatrix(vector<vector<int>>& matrix, int target) {
-        int row=0;
-        int col=matrix[0].size()-1;
-        while(row<matrix.size()&&col>=0){
-            if(matrix[row][col]==target){
-                return true;
+        int x=matrix.size();
+        int y=matrix[0].size();
+        for(int i=0;i<x;i++){
+            if(target>=matrix[i][0]&&target<=matrix[i][y-1]){
+                 for(int j=0;j<y;j++){
+                
+                    if(target==matrix[i][j]){
+                        return 1;
+                    }
+                 }
+
             }
-            else if(matrix[row][col]>target){
-                col--;
-            }
-            else{
-                row++;
-            }
+           
+                    
+                
+            
+            
         }
-        return false;
+        return 0;
+        
     }
 };
