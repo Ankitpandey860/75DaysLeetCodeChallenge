@@ -701,6 +701,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Ankitpandey860/75DaysLeetCodeChallenge/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Ankitpandey860/75DaysLeetCodeChallenge/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/Ankitpandey860/75DaysLeetCodeChallenge/tree/master/0062-unique-paths) |
+| [0069-sqrtx](https://github.com/Ankitpandey860/75DaysLeetCodeChallenge/tree/master/0069-sqrtx) |
 | [0168-excel-sheet-column-title](https://github.com/Ankitpandey860/75DaysLeetCodeChallenge/tree/master/0168-excel-sheet-column-title) |
 | [0224-basic-calculator](https://github.com/Ankitpandey860/75DaysLeetCodeChallenge/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/Ankitpandey860/75DaysLeetCodeChallenge/tree/master/0227-basic-calculator-ii) |
@@ -748,6 +749,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Ankitpandey860/75DaysLeetCodeChallenge/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Ankitpandey860/75DaysLeetCodeChallenge/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/Ankitpandey860/75DaysLeetCodeChallenge/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/Ankitpandey860/75DaysLeetCodeChallenge/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ankitpandey860/75DaysLeetCodeChallenge/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Ankitpandey860/75DaysLeetCodeChallenge/tree/master/0209-minimum-size-subarray-sum) |
@@ -1314,4 +1316,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/Ankitpandey860/75DaysLeetCodeChallenge/tree/master/0374-guess-number-higher-or-lower) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Ankitpandey860/75DaysLeetCodeChallenge/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
